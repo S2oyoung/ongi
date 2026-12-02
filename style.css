@@ -175,7 +175,7 @@ body[data-theme="white"] .bg { opacity: 0; }
   background: radial-gradient(circle, #fd7a8a 0%, #ffb055 55%, transparent 72%);
   opacity: .12; filter: blur(calc(40px * var(--k)));
 }
-.orb .sym, .orb .wave { width: 72.9%; translate: 0 -1%; }
+.orb .sym, .orb .wave { width: 72.9%; }
 .orb .sym { opacity: .92; animation: orbSym 4.8s ease-in-out infinite; }
 .orb .wave { opacity: 0; animation: orbWave 4.8s linear infinite; will-change: transform, opacity, filter; }
 .orb .wave.w2 { animation-delay: -1.6s; }
