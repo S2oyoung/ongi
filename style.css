@@ -164,8 +164,8 @@ body[data-theme="white"] .bg { opacity: 0; }
 }
 
 /* 오브 */
-/* Figma처럼 오브 중심을 화면 높이의 52% 지점(852px 중 442px)에 고정 */
-.onb-body.orb-stage { position: absolute; left: 0; right: 0; top: calc(52% - var(--half)); padding: 0 var(--gutter); justify-content: flex-start; }
+/* 오브 중심을 화면 높이의 45% 지점에 고정 (Figma 52%보다 조금 위: 실제 폰은 상태바·주소창만큼 화면이 짧아서) */
+.onb-body.orb-stage { position: absolute; left: 0; right: 0; top: calc(45% - var(--half)); padding: 0 var(--gutter); justify-content: flex-start; }
 .stage-lg { --half: min(140px, 34vw); }
 .stage-md { --half: min(105px, 26vw); }
 @media (max-height: 700px) {
