@@ -176,15 +176,14 @@ body[data-theme="white"] .bg { opacity: 0; }
   opacity: .12; filter: blur(calc(40px * var(--k)));
 }
 .orb .sym, .orb .wave { width: 72.9%; translate: 0 -1%; }
-.orb .sym { opacity: .92; animation: orbSym 4.8s linear infinite; }
+.orb .sym { opacity: .92; animation: orbSym 4.8s ease-in-out infinite; }
 .orb .wave { opacity: 0; animation: orbWave 4.8s linear infinite; will-change: transform, opacity, filter; }
 .orb .wave.w2 { animation-delay: -1.6s; }
 .orb .wave.w3 { animation-delay: -3.2s; }
 @keyframes orbSym {
-  0%, 100% { transform: scale(1); }
-  16.667%, 83.333% { transform: scale(1.0147); }
-  33.333%, 66.667% { transform: scale(1.0294); }
-  50% { transform: scale(1.0392); }
+  /* 숨쉬듯이: 들이쉬며 12% 커졌다가 내쉬며 돌아와요 (Figma 원본은 약 4%) */
+  0%, 100% { transform: scale(.97); }
+  50% { transform: scale(1.09); }
 }
 @keyframes orbWave {
   0%      { transform: scale(.980);  opacity: 0;   filter: blur(calc(1px * var(--k))); }
