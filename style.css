@@ -164,6 +164,15 @@ body[data-theme="white"] .bg { opacity: 0; }
 }
 
 /* 오브 */
+/* Figma처럼 오브 중심을 화면 높이의 52% 지점(852px 중 442px)에 고정 */
+.onb-body.orb-stage { position: absolute; left: 0; right: 0; top: calc(52% - var(--half)); padding: 0 var(--gutter); justify-content: flex-start; }
+.stage-lg { --half: min(140px, 34vw); }
+.stage-md { --half: min(105px, 26vw); }
+@media (max-height: 700px) {
+  .stage-lg { --half: min(110px, 28vw); }
+  .stage-md { --half: min(85px, 22vw); }
+}
+
 /* Figma '루미 오브 · 흐름 · 심볼 파동': 상태 1→6을 0.8초씩 선형 스마트 애니메이트(한 바퀴 4.8초).
    심볼은 회전 없이 204→212px로 살짝 숨쉬고, 심볼과 같은 모양의 파동 3개가 1.6초 간격으로 퍼지며 흐려져요. */
 .orb { position: relative; display: grid; place-items: center; --k: 1; }
